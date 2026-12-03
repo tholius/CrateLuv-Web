@@ -12,17 +12,19 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p>Last Updated: October 19, 2026</p>
+  <p>Last Updated: November 28, 2026</p>
 
   <h2>1. Information We Collect</h2>
   <p>CrateLuv is a crate-timer app for pets. To provide its features, we collect:</p>
   <ul>
-    <li><strong>Account information:</strong> your name, email address, and phone number.</li>
-    <li><strong>Contact information for your rescue cascade:</strong> the names and phone numbers of the contacts you choose to notify if a timer runs past its grace period, solely for delivering those safety alerts.</li>
+    <li><strong>Account information:</strong> your name, email address, phone number, and an account ID we assign.</li>
+    <li><strong>Contact information for your rescue cascade:</strong> the names, email addresses, and phone numbers of the contacts you choose to notify if a timer runs past its grace period, and the email address and phone number of a second owner if you add one, solely for asking their permission and delivering those safety alerts.</li>
+    <li><strong>Information you write:</strong> your rescue instructions and the name you give your crate location. Your rescue instructions are included in the alerts sent to your chosen contacts.</li>
+    <li><strong>Activity history:</strong> a record of timer events, such as when a timer started or stopped and which contacts were notified or responded.</li>
     <li><strong>Location data:</strong> with your permission, CrateLuv uses your device's location — including in the background, while the app is not open — to detect when you return to a crate location you've saved, so it can automatically stop an active timer. Background location is only used while a timer is running, and only if you've enabled this optional feature. While a timer with automatic stop is running, the App sends your phone's precise location to our servers about once a minute, including when the App is closed, which requires the &ldquo;Allow all the time&rdquo; (Android) or &ldquo;Always&rdquo; (iPhone) permission; on Android a persistent notification shows while this is active. We use these reports only to decide whether you have left and returned to your saved crate location. We keep only your most recent location report, on your account, until your next timer replaces it or you delete your account; we do not keep a history of your movements, and we do not share your location with your contacts or anyone else. You can disable location permissions at any time in your device settings, which will turn off automatic stop but will not otherwise limit the app.</li>
     <li><strong>Purchase and subscription information:</strong> if you subscribe, Apple or Google processes your payment; we do not receive your payment card details. We receive your subscription status, the product purchased, and its start and expiry dates, through our subscription-management provider, RevenueCat.</li>
-    <li><strong>Push notification tokens:</strong> a device identifier issued by Apple or Google's notification services, used to deliver timer alerts and rescue-cascade notifications to your device.</li>
-    <li><strong>Diagnostic and crash data:</strong> we use Firebase Crashlytics to automatically collect crash reports and basic device/app diagnostic information (such as device model and OS version) to help us find and fix bugs. This data is not used for advertising.</li>
+    <li><strong>Push notification tokens:</strong> a device identifier issued by Apple or Google's notification services, used to deliver timer alerts and rescue-cascade notifications to your device. The App also creates an ID for your device so that only the phone that started a timer can stop it automatically.</li>
+    <li><strong>Diagnostic and crash data:</strong> we use Firebase Crashlytics to automatically collect crash reports and basic device/app diagnostic information (such as device model and OS version), and we record whether sign-in and background location are working, to help us find and fix bugs. This data is not used for advertising.</li>
   </ul>
 
   <h2>2. How We Use This Information</h2>
@@ -44,6 +46,8 @@
     <li><strong>Carriers and SMS/voice infrastructure providers</strong> — delivering the text and voice alerts you and your contacts have opted into.</li>
     <li><strong>RevenueCat</strong> — validating App Store and Google Play purchases and reporting your subscription status to us.</li>
     <li><strong>Apple and Google</strong> — delivering push notifications to your device via their respective notification services.</li>
+    <li><strong>Expo</strong> — passing push notifications to Apple's and Google's notification services.</li>
+    <li><strong>Postmark</strong> — delivering the emails you and your contacts receive from CrateLuv.</li>
   </ul>
 
   <h2>5. Data Retention</h2>
